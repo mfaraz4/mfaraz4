@@ -15,7 +15,7 @@ I build production backend systems and SaaS platforms: REST and GraphQL APIs, au
 
 ## Selected work
 
-- **Xpert Solutions (Netherlands)** — independently delivered and launched a live agency website through freelance work: [xpertsolutions.nl](http://xpertsolutions.nl/)
+- **Xpert Solutions (Netherlands)** — independently developed in Next.js and launched a live agency website through freelance work: [xpertsolutions.nl](http://xpertsolutions.nl/)
 - **SwiftCart** — multi-store point-of-sale platform with role-based access for owners, managers and cashiers. 2nd place, ACM-W FYP Poster Competition; presented at TechXhibit 2025.
 - **Smart Waste Management System** — backend development for a waste-management platform.
 - **Appointment System** — booking and appointment management with authentication, RBAC and multi-tenancy (OptimusFox).
